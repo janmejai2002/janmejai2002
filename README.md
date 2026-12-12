@@ -1,56 +1,41 @@
-# 🚀 Hi I am Janmejai !
+## Janmejai Singh Minhas
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=janmejai2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=janmejai2002&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+**I write teardowns of how real companies build and pay for AI, with the numbers.**
 
----
+I build machine learning systems that have to work outside a notebook, and I break other people's. My background is credit risk modelling at American Express, peer-reviewed medical imaging research, and adversarial red-teaming of frontier models on Gray Swan. I'm doing an MBA at XLRI.
 
-### 💫 About Me
-I'm a PGDM Business Management Student at XLRI, navigating subjects that spam from Financial Management to Organisational Behaviour. I have a passion for automation, working with AI, AI Governance and LLM Red Teaming Research. On the dev side, I've been working on building websites and tools to help my campus establish software that builds legacy. 
-
-Recently I've also been taking part in competitions on Grayswan where I red team unreleased AI models to find vulnerabilities. 
-
+[janmejai.in](https://janmejai.in) · [About](https://janmejai.in/about/) · [LinkedIn](https://linkedin.com/in/janmejai) · [RSS](https://janmejai.in/rss.xml)
 
 ---
 
-### 🛠️ Tech Stack & Arsenal
+### Recent teardowns
 
-#### 🌐 Frontend & UI/UX
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-</p>
+- **[Uber text to SQL: how QueryGPT picks the tables before it writes SQL](https://janmejai.in/blog/uber-querygpt-text-to-sql-case-study/)**
+  Each question is routed to 7 vetted tables and 20 sample queries; query authoring drops from 10 minutes to 3.
+- **[Pinterest: 4B student LLMs and a 23% GPU cost surge](https://janmejai.in/blog/pinterest-4b-journey-llm-gpu-cost-autopsy/)**
+  A distilled 4B model serving 775 requests a second on 100 L40S GPUs, and what it did to cost of revenue.
+- **[Salesforce Agentforce: Atlas loops and the $2 deflection trap](https://janmejai.in/blog/salesforce-agentforce-autopsy/)**
+  Why an AI support agent can raise costs when deflection fails, worked through the unit economics.
+- **[Why Anthropic moved from custom agents to executable skills](https://janmejai.in/blog/dont-build-agents-build-skills/)**
+  How progressive skill folders replace bloated tool schemas.
 
-#### 🗄️ Backend & Infrastructure
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-</p>
+More in three areas on [janmejai.in](https://janmejai.in): LLM cost and inference economics; agents, skills and MCP; AI company autopsies.
 
-#### 🧠 Machine Learning & Data
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-</p>
+### Things I've built
 
+| Project | What it does |
+|---|---|
+| [Cordis](https://github.com/janmejai2002/cordis) | Stops AI coding agents from quietly weakening tests: catches deleted, skipped or faked-pass tests. Runs locally. On PyPI as [`cordis-verify`](https://pypi.org/project/cordis-verify/). |
+| [3harness](https://3harness.janmejai.in) | Runs Claude, Codex and Gemini as a coding team on one laptop: parallel workers in separate workspaces, tests, then a second agent reviews before merge. |
+| [janmejai.in](https://github.com/janmejai2002/janmejai2002.github.io) | A publication that runs itself: finds topics, drafts, makes its own artwork, checks facts and publishes at zero server cost. [How it works](https://janmejai.in/blog/how-this-blog-builds-itself/). |
+| [Prompt caching calculator](https://janmejai.in/tools/prompt-caching-calculator/) | Works out whether prompt caching saves money on your workload, and the break-even call count. |
+| [AI claims tracker](https://janmejai.in/tracker/) | Public claims about AI deployments checked against the evidence, each with a verdict and a primary source. |
 
+### Research
 
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/janmejai)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:janmejai2002@gmail.com)
+- [Fused framework for glaucoma diagnosis using OCT images](https://doi.org/10.1016/j.eswa.2022.117202), *Expert Systems with Applications* (Elsevier)
+- [Denoising techniques for cephalometric X-ray images: a comprehensive review](https://doi.org/10.1007/s11042-023-17495-z), *Multimedia Tools and Applications* (Springer)
 
-<div align="right">
-  <i>"Code is poetry, performance is the rhythm."</i> — 2026
-</div>
+---
 
-
+Mostly Python, TypeScript and Astro. Working on a teardown you'd like to see, or have numbers to share? Reach me on [LinkedIn](https://linkedin.com/in/janmejai) or by [email](mailto:janmejai2002@gmail.com).
