@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[Jeff Dean on Distillation, Picojoules, and 10,000 Tok/s Inference](https://janmejai.in/blog/jeff-dean-distillation-picojoules-10k-tok-s-inference/)**
-- **[Dario Amodei on RL Scaling, Margins, and the Exponential End](https://janmejai.in/blog/dario-amodei-rl-scaling-margins-exponential-end/)**
-- **[NemesIIS Exploits Hit 3,247 IIS Hosts via ASP.NET Compiler RCE](https://janmejai.in/blog/nemesiis-cve-2026-142748-iis-aspnet-rce-machinekey/)**
-- **[AI Spend Breaks Cloud Bills, Pushing FinOps to Live Guardrails](https://janmejai.in/blog/ai-spend-breaks-cloud-bills-finops-guardrails/)**
-- **[LLM Quantization Cuts 70B Memory From 140 GB to 35 GB](https://janmejai.in/blog/llm-quantization-70b-memory-140gb-to-35gb/)**
+- **[Jensen Huang on Extreme Co-Design and the 5-Rack AI Factory](https://janmejai.in/blog/jensen-huang-extreme-co-design-vera-rubin/)**<br><sub>Jensen Huang details why extreme co-design replaces chip-level scaling across 40 racks, 1,152 Rubin GPUs, and 60 exaflops of agentic…</sub>
+- **[GPT-6.3 Astra Trails Claude Fable by 1 Point at 4x Lower Cost](https://janmejai.in/blog/gpt-6-3-astra-vs-claude-fable-cost-per-task/)**<br><sub>GPT-6.3 Astra scores 64 vs. Claude Fable 5.2's 65 on the AA Intelligence Index at USD 6.13 vs. USD 26.54 per task by emitting 230k fewer…</sub>
+- **[US TRACE Act Proposes Model KYC, Threatening Open-Weight Supply](https://janmejai.in/blog/us-trace-act-open-weight-ai-kyc-supply-chain/)**<br><sub>The bipartisan TRACE Act proposes KYC checks for open-weight AI downloads, threatening a market where open models hit 78% of OpenRouter…</sub>
+- **[Byte-Pair Encoding Splits Text Into Subwords, Hiding Letters](https://janmejai.in/blog/byte-pair-encoding-subwords-hiding-letters/)**<br><sub>Byte-Pair Encoding glues frequent character or byte pairs into 50,257 to 200,019 subword tokens, turning " strawberry" into 1 token and…</sub>
+- **[Twilio Voice AI Autopsy: Dead-Air TTS Failures and 49.2% Margins](https://janmejai.in/blog/twilio-conversationrelay-voice-ai-autopsy/)**<br><sub>Twilio grew Q3 2026 revenue 20% to $1.56B at a 49.2% non-GAAP gross margin, while ConversationRelay failover rules target 1,115ms turn gaps…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
