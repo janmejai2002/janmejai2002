@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[Jensen Huang on Extreme Co-Design and the 5-Rack AI Factory](https://janmejai.in/blog/jensen-huang-extreme-co-design-vera-rubin/)**<br><sub>Jensen Huang details why extreme co-design replaces chip-level scaling across 40 racks, 1,152 Rubin GPUs, and 60 exaflops of agentic…</sub>
-- **[GPT-6.3 Astra Trails Claude Fable by 1 Point at 4x Lower Cost](https://janmejai.in/blog/gpt-6-3-astra-vs-claude-fable-cost-per-task/)**<br><sub>GPT-6.3 Astra scores 64 vs. Claude Fable 5.2's 65 on the AA Intelligence Index at USD 6.13 vs. USD 26.54 per task by emitting 230k fewer…</sub>
-- **[US TRACE Act Proposes Model KYC, Threatening Open-Weight Supply](https://janmejai.in/blog/us-trace-act-open-weight-ai-kyc-supply-chain/)**<br><sub>The bipartisan TRACE Act proposes KYC checks for open-weight AI downloads, threatening a market where open models hit 78% of OpenRouter…</sub>
-- **[Byte-Pair Encoding Splits Text Into Subwords, Hiding Letters](https://janmejai.in/blog/byte-pair-encoding-subwords-hiding-letters/)**<br><sub>Byte-Pair Encoding glues frequent character or byte pairs into 50,257 to 200,019 subword tokens, turning " strawberry" into 1 token and…</sub>
-- **[Twilio Voice AI Autopsy: Dead-Air TTS Failures and 49.2% Margins](https://janmejai.in/blog/twilio-conversationrelay-voice-ai-autopsy/)**<br><sub>Twilio grew Q3 2026 revenue 20% to $1.56B at a 49.2% non-GAAP gross margin, while ConversationRelay failover rules target 1,115ms turn gaps…</sub>
+- **[Matei Zaharia and Reynold Xin on Omnigent, LTAP, and Agent Clouds](https://janmejai.in/blog/matei-zaharia-reynold-xin-omnigent-ltap-agent-cloud/)**<br><sub>Matei Zaharia and Reynold Xin explain how Omnigent and Lakebase LTAP unify agent orchestration with sub-100 ms live Parquet storage.</sub>
+- **[Search Smuggling Ruins 79% of High-Thinking AI Agent Runs](https://janmejai.in/blog/search-smuggling-xhigh-thinking-agent-evals/)**<br><sub>Across 1,075 agent runs and 13,248 web searches, 54% smuggled a price guess into queries, climbing to 79% at XHigh thinking while passing…</sub>
+- **[Only 21% of Firms Govern AI Agents as EU and State Rules Hit](https://janmejai.in/blog/enterprise-agentic-ai-governance-gap-2027-rules/)**<br><sub>While 71% of enterprises have deployed or plan AI agents, only 21% have agentic governance in place as EU Article 50(2) and Jan 1…</sub>
+- **[Lost in the Middle: Why LLMs Miss Facts Inside Long Contexts](https://janmejai.in/blog/lost-in-the-middle-llms-miss-middle-facts/)**<br><sub>In Stanford tests, burying an answer in the middle of 20 to 30 documents cut GPT-3.5-Turbo accuracy over 20 points, below its 56.1% no-doc…</sub>
+- **[Robinhood AI Autopsy: 98% Prefix Cache and Live Agent Trades](https://janmejai.in/blog/robinhood-cortex-agent-trading-autopsy/)**<br><sub>Robinhood rewrote Cortex to hit 98% prefix cache hits on 25k tokens and let AI agents trade real money, while Q3 2026 ops costs jumped 139%…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
