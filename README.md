@@ -14,7 +14,7 @@
   <a href="https://janmejai.in/rss.xml">RSS</a>
 </p>
 
-I build machine learning systems that have to survive contact with production, and I break other people's. Credit risk models at American Express. Peer-reviewed medical imaging research. Adversarial red-teaming of frontier models on Gray Swan. Now an MBA at XLRI, which mostly means I read the 10-K before the press release.
+I build machine learning systems that have to survive contact with production, and I break other people's. Peer-reviewed medical imaging research. Adversarial red-teaming of frontier models on Gray Swan. Now an MBA at XLRI, which mostly means I read the 10-K before the press release.
 
 What I write: **how real companies build and pay for AI, with the numbers.** No hype cycle, no vibes. If a vendor says "40% cheaper", I want the invoice.
 

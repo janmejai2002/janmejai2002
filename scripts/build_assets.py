@@ -203,7 +203,7 @@ def hero(theme: str) -> str:
     sub = "Teardowns of how companies build and pay for AI, with the numbers."
     assert width(sub, "sans", 18) < 600, width(sub, "sans", 18)
     s.text(x0, 362, sub, "sans", 18, c["muted"])
-    s.text(x0, 396, "ex-Amex credit risk · medical imaging research · Gray Swan red-teamer · MBA, XLRI",
+    s.text(x0, 396, "AI economics · medical imaging research · Gray Swan red-teamer · MBA, XLRI",
            "mono", 13, c["muted"])
 
     # ---- terminal
