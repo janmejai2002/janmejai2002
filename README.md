@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[Matei Zaharia and Reynold Xin on Omnigent, LTAP, and Agent Clouds](https://janmejai.in/blog/matei-zaharia-reynold-xin-omnigent-ltap-agent-cloud/)**<br><sub>Matei Zaharia and Reynold Xin explain how Omnigent and Lakebase LTAP unify agent orchestration with sub-100 ms live Parquet storage.</sub>
-- **[Search Smuggling Ruins 79% of High-Thinking AI Agent Runs](https://janmejai.in/blog/search-smuggling-xhigh-thinking-agent-evals/)**<br><sub>Across 1,075 agent runs and 13,248 web searches, 54% smuggled a price guess into queries, climbing to 79% at XHigh thinking while passing…</sub>
-- **[Only 21% of Firms Govern AI Agents as EU and State Rules Hit](https://janmejai.in/blog/enterprise-agentic-ai-governance-gap-2027-rules/)**<br><sub>While 71% of enterprises have deployed or plan AI agents, only 21% have agentic governance in place as EU Article 50(2) and Jan 1…</sub>
-- **[Lost in the Middle: Why LLMs Miss Facts Inside Long Contexts](https://janmejai.in/blog/lost-in-the-middle-llms-miss-middle-facts/)**<br><sub>In Stanford tests, burying an answer in the middle of 20 to 30 documents cut GPT-3.5-Turbo accuracy over 20 points, below its 56.1% no-doc…</sub>
-- **[Robinhood AI Autopsy: 98% Prefix Cache and Live Agent Trades](https://janmejai.in/blog/robinhood-cortex-agent-trading-autopsy/)**<br><sub>Robinhood rewrote Cortex to hit 98% prefix cache hits on 25k tokens and let AI agents trade real money, while Q3 2026 ops costs jumped 139%…</sub>
+- **[Box AI Autopsy: 90% Token Cut, Ensemble Gates, and 79.1% Margin](https://janmejai.in/blog/box-extract-context-retrieval-autopsy/)**<br><sub>Box cut retrieval tokens 90% and grew Q3 FY27 billings 14% to $338.6M, while ensemble extraction gates route low-confidence PDF fields to…</sub>
+- **[John Schulman, Beren Millidge, and Charlie O'Neill on RSI Limits](https://janmejai.in/blog/schulman-millidge-oneill-recursive-self-improvement-limits/)**<br><sub>John Schulman, Beren Millidge, and Charlie O'Neill debate why RL entropy collapse and a millionfold sample-efficiency gap block recursive…</sub>
+- **[Lean Checks Clear OpenAI's 199K-Line Proof, Leaving One Gap](https://janmejai.in/blog/mit-6-kernel-lean-audit-openai-erh-proof/)**<br><sub>MIT's Andrew Sutherland audited OpenAI's 199,784-line Lean 4 ERH proof across 6 kernels with zero errors, leaving only human…</sub>
+- **[92% Use AI, Yet Only 41% Govern It and 43% Skip Compliance Costs](https://janmejai.in/blog/gartner-ai-governance-gap-roi-compliance-costs/)**<br><sub>Gartner's Dec 14 survey of 697 AI leaders finds 92% use AI, only 41% have formal governance, and 43% exclude governance costs from AI ROI.</sub>
+- **[RAG Chunking Fixes Bad AI Answers Before Retrieval Starts](https://janmejai.in/blog/rag-chunking-strategies-fixed-recursive-semantic/)**<br><sub>Document chunking sits at step 1 of RAG: fixed 300-500 token windows fit short FAQs, while recursive splitting preserves paragraphs before…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
