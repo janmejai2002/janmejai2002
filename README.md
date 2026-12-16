@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
+- **[Anthropic on Decoupling Agent Brains, Hands, and Rust APIs](https://janmejai.in/blog/anthropic-managed-agents-brain-hands-rust-messages-api/)**<br><sub>Anthropic's Katelyn Lesse and Angela Jiang detail Managed Agents' brain-hands split, credential proxies, and a Rust API rewrite cutting CPU…</sub>
+- **[DeepSeek-V4.1-Flash-1214 Doubles Terminal-Bench to 61.1 at 3-Bit](https://janmejai.in/blog/deepseek-v4-1-flash-1214-terminal-bench-3bit-exl3/)**<br><sub>DeepSeek-V4.1-Flash-1214 jumped to 61.1 on Terminal-Bench 4.1 and 83.3 on OSWorld V2.1, while a 3.07 bpw EXL3 quant fits on 2x DGX Sparks…</sub>
+- **[72% See AI ROI, Yet Only 25% Transform End-to-End Workflows](https://janmejai.in/blog/wipro-ai-proof-72-roi-25-end-to-end-transformation/)**<br><sub>Wipro's Dec 15 survey of 1,241 leaders finds 96% raising 2027 AI budgets and 72% seeing ROI, yet only 25% transformed workflows end-to-end.</sub>
+- **[LLM Function Calling Outputs JSON Orders, Your Code Runs Them](https://janmejai.in/blog/llm-function-calling-json-orders-code-runs/)**<br><sub>LLM function calling emits structured JSON orders, not executed code. Native schemas cut 15-25% ReAct parse errors near zero and 40% fewer…</sub>
 - **[Box AI Autopsy: 90% Token Cut, Ensemble Gates, and 79.1% Margin](https://janmejai.in/blog/box-extract-context-retrieval-autopsy/)**<br><sub>Box cut retrieval tokens 90% and grew Q3 FY27 billings 14% to $338.6M, while ensemble extraction gates route low-confidence PDF fields to…</sub>
-- **[John Schulman, Beren Millidge, and Charlie O'Neill on RSI Limits](https://janmejai.in/blog/schulman-millidge-oneill-recursive-self-improvement-limits/)**<br><sub>John Schulman, Beren Millidge, and Charlie O'Neill debate why RL entropy collapse and a millionfold sample-efficiency gap block recursive…</sub>
-- **[Lean Checks Clear OpenAI's 199K-Line Proof, Leaving One Gap](https://janmejai.in/blog/mit-6-kernel-lean-audit-openai-erh-proof/)**<br><sub>MIT's Andrew Sutherland audited OpenAI's 199,784-line Lean 4 ERH proof across 6 kernels with zero errors, leaving only human…</sub>
-- **[92% Use AI, Yet Only 41% Govern It and 43% Skip Compliance Costs](https://janmejai.in/blog/gartner-ai-governance-gap-roi-compliance-costs/)**<br><sub>Gartner's Dec 14 survey of 697 AI leaders finds 92% use AI, only 41% have formal governance, and 43% exclude governance costs from AI ROI.</sub>
-- **[RAG Chunking Fixes Bad AI Answers Before Retrieval Starts](https://janmejai.in/blog/rag-chunking-strategies-fixed-recursive-semantic/)**<br><sub>Document chunking sits at step 1 of RAG: fixed 300-500 token windows fit short FAQs, while recursive splitting preserves paragraphs before…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
