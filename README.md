@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[Why 70% of Manufacturers Halt Scaling Working AI](https://janmejai.in/blog/why-70-percent-manufacturers-halt-scaling-working-ai/)**<br><sub>A 302-leader TCS and AMD study shows 86% of manufacturers lift margins with AI, yet 70% halt scaling because recurring and multi-site costs…</sub>
-- **[RAG vs. Fine-Tuning: Knowledge Layer vs. Behavior](https://janmejai.in/blog/rag-vs-fine-tuning-knowledge-layer-vs-behavior/)**<br><sub>RAG injects current, citable facts at inference time; fine-tuning shapes behavior in weights. A 1M-token fine-tune is 10M times smaller…</sub>
-- **[Why Frontier Coding Agents Break Written Skill Rules](https://janmejai.in/blog/why-frontier-coding-agents-break-written-skill-rules/)**<br><sub>Opus and Sonnet triggered 3,787 blocked tool calls in Hatamoto, while Superpowers cut Codex Sol from 65.5% to 54.8% and nearly tripled cost…</sub>
-- **[How Wayfair Cut Multimodal Tag-Validation Costs by 94%](https://janmejai.in/blog/wayfair-multimodal-tag-validation-cost-autopsy/)**<br><sub>Wayfair's 1M-product AI tag pilot hit $400K. In-prompt batching and GPT-5-mini cut inference cost 94%, though recall fell 7 points.</sub>
-- **[Anthropic on Decoupling Agent Brains, Hands, and Rust APIs](https://janmejai.in/blog/anthropic-managed-agents-brain-hands-rust-messages-api/)**<br><sub>Anthropic's Katelyn Lesse and Angela Jiang detail Managed Agents' brain-hands split, credential proxies, and a Rust API rewrite cutting CPU…</sub>
+- **[YC Paper Club on Why Inference Matters 12x More Than Training](https://janmejai.in/blog/yc-paper-club-inference-12x-training/)**<br><sub>DeepSeek serves 5.6x its training H800 hours every year, yet open-model provider variance and 1% vs 5% cache misses dominate production…</sub>
+- **[Voyage AI ilogs Compresses Agent Logs 26x Faster](https://janmejai.in/blog/voyage-ai-ilogs-compresses-agent-logs-26x-faster/)**<br><sub>Voyage AI's 368M-parameter ilogs hits 12.7x compression on mixed agent logs (26x faster than paq8px -8), using integer-only math for…</sub>
+- **[Google's $1B FTC Fine Sets the Price of Default-On AI](https://janmejai.in/blog/googles-1b-ftc-fine-sets-price-of-default-on-ai/)**<br><sub>Google agreed to a record 1 billion USD FTC COPPA penalty (2.5x TikTok's 400 million USD) over default-on Gemini, forcing unbundled AI-free…</sub>
+- **[Cosine Similarity: How AI Measures Direction Over Length](https://janmejai.in/blog/cosine-similarity-measures-direction-over-length/)**<br><sub>Cosine similarity scores the angle between vectors on a -1 to 1 scale so a 10x longer document still scores 1.0 while Euclidean distance…</sub>
+- **[Etsy AI Autopsy: 3-Tier Distillation and 10ms Search](https://janmejai.in/blog/etsy-three-tier-distillation-search-autopsy/)**<br><sub>Etsy distilled o3 into Qwen 3 VL 4B and a BERT student under 10ms, lifting relevant search results from 58% to 62% while cutting live-query…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
