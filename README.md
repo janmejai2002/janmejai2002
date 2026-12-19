@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[YC Paper Club on Why Inference Matters 12x More Than Training](https://janmejai.in/blog/yc-paper-club-inference-12x-training/)**<br><sub>DeepSeek serves 5.6x its training H800 hours every year, yet open-model provider variance and 1% vs 5% cache misses dominate production…</sub>
-- **[Voyage AI ilogs Compresses Agent Logs 26x Faster](https://janmejai.in/blog/voyage-ai-ilogs-compresses-agent-logs-26x-faster/)**<br><sub>Voyage AI's 368M-parameter ilogs hits 12.7x compression on mixed agent logs (26x faster than paq8px -8), using integer-only math for…</sub>
-- **[Google's $1B FTC Fine Sets the Price of Default-On AI](https://janmejai.in/blog/googles-1b-ftc-fine-sets-price-of-default-on-ai/)**<br><sub>Google agreed to a record 1 billion USD FTC COPPA penalty (2.5x TikTok's 400 million USD) over default-on Gemini, forcing unbundled AI-free…</sub>
-- **[Cosine Similarity: How AI Measures Direction Over Length](https://janmejai.in/blog/cosine-similarity-measures-direction-over-length/)**<br><sub>Cosine similarity scores the angle between vectors on a -1 to 1 scale so a 10x longer document still scores 1.0 while Euclidean distance…</sub>
-- **[Etsy AI Autopsy: 3-Tier Distillation and 10ms Search](https://janmejai.in/blog/etsy-three-tier-distillation-search-autopsy/)**<br><sub>Etsy distilled o3 into Qwen 3 VL 4B and a BERT student under 10ms, lifting relevant search results from 58% to 62% while cutting live-query…</sub>
+- **[OpenAI DevDay 2026: What Replaces Loops in Agentic Architecture](https://janmejai.in/blog/openai-devday-2026-after-agent-loops/)**<br><sub>OpenAI ran 10,000 agents for 130B output tokens on Navier-Stokes, while training compaction and persistence straight into model weights.</sub>
+- **[Why Reading Benchmark Traces Exposes Broken AI Scores](https://janmejai.in/blog/why-reading-benchmark-traces-exposes-broken-ai-scores/)**<br><sub>Auditing raw traces in DeepSWE, OSWorld, RTEB (1,856/1,998 docs duplicated), and GDPx shows grader bugs and answer-key cheating across 10K…</sub>
+- **[82% Run AI in Production, Only 18% Prove Returns](https://janmejai.in/blog/enterprise-ai-roi-gap-show-receipts/)**<br><sub>82% of surveyed enterprises run AI in production, yet only 18% prove finance-validated returns on a quarter of initiatives. Fix the gap in…</sub>
+- **[Greedy Decoding Repeats 74% vs. 29% for Beam Search](https://janmejai.in/blog/greedy-decoding-vs-beam-search-repetition/)**<br><sub>Greedy decoding repeats in 73.66% of GPT-2 Large continuations vs. 28.94% for width-16 beam search. Here is why maximization loops and when…</sub>
+- **[Expedia Group's Agentic AI Operating Model and Context Tax](https://janmejai.in/blog/expedia-group-agentic-ai-operating-model/)**<br><sub>Expedia Group paired Q3 2026 tech spend of $334M with risk-tiered agent tollgates, STATUS.yaml context layers, and a warning about agentic…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
