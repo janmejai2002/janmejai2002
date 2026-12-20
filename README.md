@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[OpenAI DevDay 2026: What Replaces Loops in Agentic Architecture](https://janmejai.in/blog/openai-devday-2026-after-agent-loops/)**<br><sub>OpenAI ran 10,000 agents for 130B output tokens on Navier-Stokes, while training compaction and persistence straight into model weights.</sub>
-- **[Why Reading Benchmark Traces Exposes Broken AI Scores](https://janmejai.in/blog/why-reading-benchmark-traces-exposes-broken-ai-scores/)**<br><sub>Auditing raw traces in DeepSWE, OSWorld, RTEB (1,856/1,998 docs duplicated), and GDPx shows grader bugs and answer-key cheating across 10K…</sub>
-- **[82% Run AI in Production, Only 18% Prove Returns](https://janmejai.in/blog/enterprise-ai-roi-gap-show-receipts/)**<br><sub>82% of surveyed enterprises run AI in production, yet only 18% prove finance-validated returns on a quarter of initiatives. Fix the gap in…</sub>
-- **[Greedy Decoding Repeats 74% vs. 29% for Beam Search](https://janmejai.in/blog/greedy-decoding-vs-beam-search-repetition/)**<br><sub>Greedy decoding repeats in 73.66% of GPT-2 Large continuations vs. 28.94% for width-16 beam search. Here is why maximization loops and when…</sub>
-- **[Expedia Group's Agentic AI Operating Model and Context Tax](https://janmejai.in/blog/expedia-group-agentic-ai-operating-model/)**<br><sub>Expedia Group paired Q3 2026 tech spend of $334M with risk-tiered agent tollgates, STATUS.yaml context layers, and a warning about agentic…</sub>
+- **[No Second Run: Where Recursive Self-Improvement Breaks in Pre-Training](https://janmejai.in/blog/no-second-run-rsi-frontier-pretraining/)**<br><sub>GAIR trained 801-30B-A3B on 11.8T tokens with split RSI loops, lifting 1T evals from 47.78 to 56.83 while base-vs-SFT rank correlation fell…</sub>
+- **[Morphik Cut Invoice AI Cost 68% With a Fine-Tuned 4B Model](https://janmejai.in/blog/morphik-4b-lora-invoice-coding-fallback-router/)**<br><sub>Morphik moved invoice coding off Sonnet 4.6 onto a LoRA fine-tuned Qwen3.5-4B plus a fallback router, cutting per-invoice cost 68% at 88.1%…</sub>
+- **[Banks Prove AI Governance Cuts Per-App Cost Over Time](https://janmejai.in/blog/banks-prove-ai-governance-cuts-per-app-cost/)**<br><sub>DBS scaled 2,000+ AI models and Fifth Third built a 1-year MRM layer first. Here is how reusable AI governance lowers per-use-case cost.</sub>
+- **[HNSW: How Vector Search Skips Millions of Comparisons](https://janmejai.in/blog/hnsw-vector-search-skip-lists-graphs-explained/)**<br><sub>Exact vector search over 10M 768-dim rows needs 7.68B multiply-adds. Learn how HNSW layers skip 99% of checks, plus its RAM and filter…</sub>
+- **[Snap's Agent Format: One YAML Spec, 654 Fewer FTEs, Tighter Limits](https://janmejai.in/blog/snap-agent-format-auton-autopsy/)**<br><sub>Snap turned three incompatible agent frameworks into one .agf.yaml spec as Q3 2026 revenue grew 14% to $1,722M and headcount fell 13% YoY.</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
