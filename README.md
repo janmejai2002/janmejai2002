@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[No Second Run: Where Recursive Self-Improvement Breaks in Pre-Training](https://janmejai.in/blog/no-second-run-rsi-frontier-pretraining/)**<br><sub>GAIR trained 801-30B-A3B on 11.8T tokens with split RSI loops, lifting 1T evals from 47.78 to 56.83 while base-vs-SFT rank correlation fell…</sub>
-- **[Morphik Cut Invoice AI Cost 68% With a Fine-Tuned 4B Model](https://janmejai.in/blog/morphik-4b-lora-invoice-coding-fallback-router/)**<br><sub>Morphik moved invoice coding off Sonnet 4.6 onto a LoRA fine-tuned Qwen3.5-4B plus a fallback router, cutting per-invoice cost 68% at 88.1%…</sub>
-- **[Banks Prove AI Governance Cuts Per-App Cost Over Time](https://janmejai.in/blog/banks-prove-ai-governance-cuts-per-app-cost/)**<br><sub>DBS scaled 2,000+ AI models and Fifth Third built a 1-year MRM layer first. Here is how reusable AI governance lowers per-use-case cost.</sub>
-- **[HNSW: How Vector Search Skips Millions of Comparisons](https://janmejai.in/blog/hnsw-vector-search-skip-lists-graphs-explained/)**<br><sub>Exact vector search over 10M 768-dim rows needs 7.68B multiply-adds. Learn how HNSW layers skip 99% of checks, plus its RAM and filter…</sub>
-- **[Snap's Agent Format: One YAML Spec, 654 Fewer FTEs, Tighter Limits](https://janmejai.in/blog/snap-agent-format-auton-autopsy/)**<br><sub>Snap turned three incompatible agent frameworks into one .agf.yaml spec as Q3 2026 revenue grew 14% to $1,722M and headcount fell 13% YoY.</sub>
+- **[Why AI Compute Comes in Rectangles: Erik Bernhardsson on Modal](https://janmejai.in/blog/erik-bernhardsson-modal-rectangular-gpu-compute/)**<br><sub>Modal runs 8-second median sandboxes and up to 1M in under a minute, exposing why 3-year GPU contracts mismatch bursty inference demand.</sub>
+- **[CVE-2026-155920: Unpatched llama.cpp RPC Memory Flaw](https://janmejai.in/blog/cve-2026-155920-llamacpp-ggml-rpc-memory-flaw/)**<br><sub>CVE-2026-155920 (CVSS 9.8) lets unauthenticated clients read and write ggml-rpc-server memory on TCP 50052. Audit exposure and lock it down.</sub>
+- **[MITNC-1.0 License Exposes the AI Licensing Backlash](https://janmejai.in/blog/mitnc-1-0-license-ai-licensing-backlash/)**<br><sub>MITNC-1.0 bars Anthropic after its Dec 18 Claude AI research caps, yet its non-OSI carve-out breaks enterprise procurement allowlists.</sub>
+- **[FlashAttention: Why Moving Bytes Beats Doing Less Math](https://janmejai.in/blog/flashattention-moving-bytes-beats-doing-less-math/)**<br><sub>FlashAttention speeds up Transformers by cutting GPU memory traffic 9x (40.3 GB to 4.4 GB), doing extra math in fast SRAM instead of…</sub>
+- **[Okta's AI Agent Auth: Five Token Hops and a 1-Hour Revocation Gap](https://janmejai.in/blog/okta-ai-agent-auth-five-hops-revocation-gap/)**<br><sub>Okta hits $834M in Q3 FY27 while shipping XAA, WIF, and SPIFFE auth for AI agents. A 1-hour revocation gap still separates kill-switch from…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
