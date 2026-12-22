@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[Why AI Compute Comes in Rectangles: Erik Bernhardsson on Modal](https://janmejai.in/blog/erik-bernhardsson-modal-rectangular-gpu-compute/)**<br><sub>Modal runs 8-second median sandboxes and up to 1M in under a minute, exposing why 3-year GPU contracts mismatch bursty inference demand.</sub>
-- **[CVE-2026-155920: Unpatched llama.cpp RPC Memory Flaw](https://janmejai.in/blog/cve-2026-155920-llamacpp-ggml-rpc-memory-flaw/)**<br><sub>CVE-2026-155920 (CVSS 9.8) lets unauthenticated clients read and write ggml-rpc-server memory on TCP 50052. Audit exposure and lock it down.</sub>
-- **[MITNC-1.0 License Exposes the AI Licensing Backlash](https://janmejai.in/blog/mitnc-1-0-license-ai-licensing-backlash/)**<br><sub>MITNC-1.0 bars Anthropic after its Dec 18 Claude AI research caps, yet its non-OSI carve-out breaks enterprise procurement allowlists.</sub>
-- **[FlashAttention: Why Moving Bytes Beats Doing Less Math](https://janmejai.in/blog/flashattention-moving-bytes-beats-doing-less-math/)**<br><sub>FlashAttention speeds up Transformers by cutting GPU memory traffic 9x (40.3 GB to 4.4 GB), doing extra math in fast SRAM instead of…</sub>
-- **[Okta's AI Agent Auth: Five Token Hops and a 1-Hour Revocation Gap](https://janmejai.in/blog/okta-ai-agent-auth-five-hops-revocation-gap/)**<br><sub>Okta hits $834M in Q3 FY27 while shipping XAA, WIF, and SPIFFE auth for AI agents. A 1-hour revocation gap still separates kill-switch from…</sub>
+- **[Why Dummy Tokens in Gemini Managed Agents Still Allow Abuse](https://janmejai.in/blog/gemini-managed-agents-egress-proxy-dummy-tokens/)**<br><sub>Google DeepMind's Philipp Schmid shows how write-only dummy tokens return 403 off-domain, yet egress proxies leave confused-deputy…</sub>
+- **[vLLM Semantic Router Ships 9 Agent Recipes and 18 Models](https://janmejai.in/blog/vllm-semantic-router-agent-recipes-18-models/)**<br><sub>vLLM Semantic Router's recipes.vllm-sr.ai ships 9 stateful agent recipes, 5 model tiers, 18 open decision models, and 189/189 checks across…</sub>
+- **[84% of CFOs Raise AI Spend While Only 29% Track ROI](https://janmejai.in/blog/cfos-raise-ai-spend-while-only-29-percent-track-roi/)**<br><sub>Grant Thornton's Q4 2026 survey of 227 U.S. CFOs shows 84% raising 2027 AI budgets while only 29% consistently track ROI, exposing a…</sub>
+- **[RoPE: How LLMs Track Word Order by Rotating Vectors](https://janmejai.in/blog/rope-how-llms-track-word-order-by-rotating-vectors/)**<br><sub>RoPE encodes token order by rotating 2D query and key pairs with zero extra weights, cutting GPT-NeoX 150M loss to 2.759 and scaling…</sub>
+- **[CrowdStrike AI Autopsy: 93% Cheaper Prompt Checks and 8x Agent Cuts](https://janmejai.in/blog/crowdstrike-safemind-agentworks-cost-autopsy/)**<br><sub>CrowdStrike's Falcon Guardian tops $100M ARR as SafeMind cuts prompt-check cost 93% (150ms vs 2s) and trace pruning trims agent runs 8x.</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
