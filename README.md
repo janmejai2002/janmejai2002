@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[Why Dummy Tokens in Gemini Managed Agents Still Allow Abuse](https://janmejai.in/blog/gemini-managed-agents-egress-proxy-dummy-tokens/)**<br><sub>Google DeepMind's Philipp Schmid shows how write-only dummy tokens return 403 off-domain, yet egress proxies leave confused-deputy…</sub>
-- **[vLLM Semantic Router Ships 9 Agent Recipes and 18 Models](https://janmejai.in/blog/vllm-semantic-router-agent-recipes-18-models/)**<br><sub>vLLM Semantic Router's recipes.vllm-sr.ai ships 9 stateful agent recipes, 5 model tiers, 18 open decision models, and 189/189 checks across…</sub>
-- **[84% of CFOs Raise AI Spend While Only 29% Track ROI](https://janmejai.in/blog/cfos-raise-ai-spend-while-only-29-percent-track-roi/)**<br><sub>Grant Thornton's Q4 2026 survey of 227 U.S. CFOs shows 84% raising 2027 AI budgets while only 29% consistently track ROI, exposing a…</sub>
-- **[RoPE: How LLMs Track Word Order by Rotating Vectors](https://janmejai.in/blog/rope-how-llms-track-word-order-by-rotating-vectors/)**<br><sub>RoPE encodes token order by rotating 2D query and key pairs with zero extra weights, cutting GPT-NeoX 150M loss to 2.759 and scaling…</sub>
-- **[CrowdStrike AI Autopsy: 93% Cheaper Prompt Checks and 8x Agent Cuts](https://janmejai.in/blog/crowdstrike-safemind-agentworks-cost-autopsy/)**<br><sub>CrowdStrike's Falcon Guardian tops $100M ARR as SafeMind cuts prompt-check cost 93% (150ms vs 2s) and trace pruning trims agent runs 8x.</sub>
+- **[LangChain on Agent Goals, Robin, and 450x Cheaper Evals](https://janmejai.in/blog/langchain-goals-robin-raven-1-agent-engineering/)**<br><sub>Harrison Chase and Julia Schottenstein explain why goals break naive agents and how raven-1 cuts 5M-token trace grading from USD 497 to USD…</sub>
+- **[10,000 Fake skills.sh Agent Skills Shipped a Stealer](https://janmejai.in/blog/leaderboardcoup-fake-skills-sh-agent-skills-stealer/)**<br><sub>LeaderboardCoup pushed ~10,000 fake AI agent skills onto skills.sh (101.4M displayed installs), dropping dxgibudget.exe on Windows/WSL via…</sub>
+- **[95% of CEOs Expect AI Transformation; 7% Have It](https://janmejai.in/blog/ceos-expect-ai-transformation-only-7-percent-have-it/)**<br><sub>Teneo's Vision 2027 survey of 400+ public CEOs and 340 investors shows 95% expect AI transformation, only 7% have it, and 81% demand ROI…</sub>
+- **[BPE Tokenization Turns Text Into IDs by Merging Pairs](https://janmejai.in/blog/bpe-tokenization-turns-text-into-ids-by-merging-pairs/)**<br><sub>Byte-Pair Encoding turns text into LLM token IDs by merging frequent pairs; byte-level BPE starts from 256 bytes so emojis and rare scripts…</sub>
+- **[MongoDB AI Autopsy: Bounded Context and $781.7M Agentic Economics](https://janmejai.in/blog/mongodb-agentic-platform-bounded-context-autopsy/)**<br><sub>MongoDB hits $781.7M in Q3 FY27 (+24% YoY) as Atlas grows 29%, betting on bounded context, MCP gateways, and Atlas Agent Engine over raw…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
