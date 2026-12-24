@@ -54,4 +54,4 @@ MBA student at XLRI Delhi-NCR. I write about AI at [janmejai.in](https://janmeja
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/janmejai) · [Email](mailto:janmejai2002@gmail.com) · [RSS](https://janmejai.in/rss.xml)
+[About me](https://janmejai.in/about/) · [LinkedIn](https://www.linkedin.com/in/janmejai) · [Email](mailto:janmejai2002@gmail.com) · [RSS](https://janmejai.in/rss.xml)
