@@ -45,11 +45,11 @@ What I write: **how real companies build and pay for AI, with the numbers.** No 
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
-- **[LangChain on Agent Goals, Robin, and 450x Cheaper Evals](https://janmejai.in/blog/langchain-goals-robin-raven-1-agent-engineering/)**<br><sub>Harrison Chase and Julia Schottenstein explain why goals break naive agents and how raven-1 cuts 5M-token trace grading from USD 497 to USD…</sub>
-- **[10,000 Fake skills.sh Agent Skills Shipped a Stealer](https://janmejai.in/blog/leaderboardcoup-fake-skills-sh-agent-skills-stealer/)**<br><sub>LeaderboardCoup pushed ~10,000 fake AI agent skills onto skills.sh (101.4M displayed installs), dropping dxgibudget.exe on Windows/WSL via…</sub>
-- **[95% of CEOs Expect AI Transformation; 7% Have It](https://janmejai.in/blog/ceos-expect-ai-transformation-only-7-percent-have-it/)**<br><sub>Teneo's Vision 2027 survey of 400+ public CEOs and 340 investors shows 95% expect AI transformation, only 7% have it, and 81% demand ROI…</sub>
-- **[BPE Tokenization Turns Text Into IDs by Merging Pairs](https://janmejai.in/blog/bpe-tokenization-turns-text-into-ids-by-merging-pairs/)**<br><sub>Byte-Pair Encoding turns text into LLM token IDs by merging frequent pairs; byte-level BPE starts from 256 bytes so emojis and rare scripts…</sub>
-- **[MongoDB AI Autopsy: Bounded Context and $781.7M Agentic Economics](https://janmejai.in/blog/mongodb-agentic-platform-bounded-context-autopsy/)**<br><sub>MongoDB hits $781.7M in Q3 FY27 (+24% YoY) as Atlas grows 29%, betting on bounded context, MCP gateways, and Atlas Agent Engine over raw…</sub>
+- **[Grok Bot at 11,000 PRs: Why Intent and Lint Beat Prompts](https://janmejai.in/blog/grok-bot-11000-prs-intent-skills-cross-family-evals/)**<br><sub>Lauren Tan and Matt Palmer unpack 11,000 monthly PRs, ~0.5% reverts, a 100-skill cap, and why cross-family judges catch self-preference…</sub>
+- **[1-Bit Qwen4 Quants Collapse to 17.7% on Local Agents](https://janmejai.in/blog/1-bit-qwen4-quants-collapse-local-agents/)**<br><sub>Hugging Face's Local LLM Leaderboard shows Qwen4-35B-A3B holds near 50% down to 2-bit on DeepSWE, then collapses to 17.7% at 1-bit.</sub>
+- **[99% Try AI Agents in India; Only 23% Run Production](https://janmejai.in/blog/india-ai-agents-production-gap-pwc-2026/)**<br><sub>PwC India's survey of 230 enterprises finds 99% testing AI agents, but only 23% run them in production because governance and hard KPIs lag.</sub>
+- **[How LLM Quantization Cuts Memory by Mapping to INT4](https://janmejai.in/blog/how-llm-quantization-cuts-memory-int4/)**<br><sub>Quantization shrinks a 7B model's raw weights from about 14 GB in FP16 to about 3.5 GB in INT4 by mapping floats onto 16 discrete integer…</sub>
+- **[How eBay Trained e-Llama 70B on 480 H100s Without Forgetting](https://janmejai.in/blog/ebay-e-llama-70b-continued-pretraining-autopsy/)**<br><sub>eBay spent 340k H100 GPU-hours adapting Llama 3.1 to e-commerce for 25%-30% domain gains and 1% general NLU loss, while Q3 2026 GAAP…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
