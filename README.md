@@ -38,11 +38,11 @@ MBA student at XLRI Delhi-NCR. I write about AI at [janmejai.in](https://janmeja
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
+- **[Sergey Levine: Why Simulations Cannot Replace Real-World Robot RL](https://janmejai.in/blog/sergey-levine-real-world-robot-rl-pi1-horizon/)**<br><sub>Sergey Levine says sims cannot replace real-world robot RL; Physical Intelligence hit a 413-second task horizon on pi-1 vs. 39 seconds on…</sub>
+- **[Claude 5.6 schema\_enforcement\_failed Returns 200 and Bills](https://janmejai.in/blog/claude-5-6-schema-enforcement-failed-200/)**<br><sub>Claude 5.6 can return HTTP 200 with stop\_reason schema\_enforcement\_failed and bill generated tokens. Here is the cross-platform guard and…</sub>
+- **[Workday $750M AI ARR Claim: What the Q3 FY27 Filing Shows](https://janmejai.in/blog/workday-750m-ai-arr-claim-q3-fy27-autopsy/)**<br><sub>Workday claims over $750M in AI ARR (up 130% YoY), yet Q4 FY27 subscription growth guides to 10% and only 525 customers use Flex Credits…</sub>
 - **[Grok Bot at 11,000 PRs: Why Intent and Lint Beat Prompts](https://janmejai.in/blog/grok-bot-11000-prs-intent-skills-cross-family-evals/)**<br><sub>Lauren Tan and Matt Palmer unpack 11,000 monthly PRs, ~0.5% reverts, a 100-skill cap, and why cross-family judges catch self-preference…</sub>
 - **[1-Bit Qwen4 Quants Collapse to 17.7% on Local Agents](https://janmejai.in/blog/1-bit-qwen4-quants-collapse-local-agents/)**<br><sub>Hugging Face's Local LLM Leaderboard shows Qwen4-35B-A3B holds near 50% down to 2-bit on DeepSWE, then collapses to 17.7% at 1-bit.</sub>
-- **[99% Try AI Agents in India; Only 23% Run Production](https://janmejai.in/blog/india-ai-agents-production-gap-pwc-2026/)**<br><sub>PwC India's survey of 230 enterprises finds 99% testing AI agents, but only 23% run them in production because governance and hard KPIs lag.</sub>
-- **[How LLM Quantization Cuts Memory by Mapping to INT4](https://janmejai.in/blog/how-llm-quantization-cuts-memory-int4/)**<br><sub>Quantization shrinks a 7B model's raw weights from about 14 GB in FP16 to about 3.5 GB in INT4 by mapping floats onto 16 discrete integer…</sub>
-- **[How eBay Trained e-Llama 70B on 480 H100s Without Forgetting](https://janmejai.in/blog/ebay-e-llama-70b-continued-pretraining-autopsy/)**<br><sub>eBay spent 340k H100 GPU-hours adapting Llama 3.1 to e-commerce for 25%-30% domain gains and 1% general NLU loss, while Q3 2026 GAAP…</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
