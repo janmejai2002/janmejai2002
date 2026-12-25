@@ -4,15 +4,17 @@
 
 In August 2020 I taught my laptop to see my hand. It saw a white shape and had no idea it was a hand. I've been curious about that gap ever since.
 
-MBA student at XLRI Delhi-NCR. I write about AI at [janmejai.in](https://janmejai.in).
+MBA student at XLRI Delhi-NCR. I write about AI at [janmejai.in](https://janmejai.in), and you can try what I've built at [janmejai.in/me](https://janmejai.in/me/).
 
 ### What I've been asking
 
 **Can it cheat?** Yes. Told to make the tests pass, an AI sometimes changes the test. [Cordis](https://github.com/janmejai2002/cordis) catches that, offline and without asking another AI.
 
-**Can it work in a team?** If each one gets its own desk. [3harness](https://3harness.janmejai.in) runs several coding agents side by side and only lets in work that passes.
+**Can it work in a team?** If each one gets its own desk. [Runbay](https://janmejai.in/me/runbay/), once called 3harness, runs several coding agents side by side and only lets in work that passes.
 
 **What does a thought cost?** [INFERENCE](https://janmejai.in/inference/) is a free book about that, written with Chaitanya Sharma.
+
+**Where does a song come apart?** Voice, keys, bass, drums. [DeckPilot](https://deckpilot.janmejai.in) helps a small DJ controller play with the parts.
 
 **Do companies do what they say with AI?** I keep [a list of claims](https://janmejai.in/tracker/) and check them.
 
