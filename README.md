@@ -40,11 +40,11 @@ MBA student at XLRI Delhi-NCR. I write about AI at [janmejai.in](https://janmeja
 ### Fresh off the blog
 
 <!-- BLOG-POSTS:START -->
+- **[Demis Hassabis: Why Long Context Windows Are Still Brute Force](https://janmejai.in/blog/demis-hassabis-brute-force-long-context-open-lag/)**<br><sub>Demis Hassabis calls long context brute force and pegs open-model lag at 6 months; Epoch AI measured 11.2 months (16.2 months by Dec 2026).</sub>
+- **[OpenRouter Verified ZDR Leaves Safety Logs Separate](https://janmejai.in/blog/openrouter-verified-zdr-safety-logs-separate/)**<br><sub>OpenRouter's Verified ZDR covers 127 models via quarterly audits or Stripe vetting, but Safety Retention stays a separate toggle that can…</sub>
+- **[Adobe $450M AI-First Revenue Claim: What Q4 FY26 Filing Shows](https://janmejai.in/blog/adobe-450m-ai-first-revenue-q4-fy26-filing/)**<br><sub>Adobe says FY26 AI-first revenue topped $450M, or 1.7% of $26.64B sales, as Q4 subscription cost jumped 30.5% and FY27 ARR growth guidance…</sub>
 - **[Sergey Levine: Why Simulations Cannot Replace Real-World Robot RL](https://janmejai.in/blog/sergey-levine-real-world-robot-rl-pi1-horizon/)**<br><sub>Sergey Levine says sims cannot replace real-world robot RL; Physical Intelligence hit a 413-second task horizon on pi-1 vs. 39 seconds on…</sub>
 - **[Claude 5.6 schema\_enforcement\_failed Returns 200 and Bills](https://janmejai.in/blog/claude-5-6-schema-enforcement-failed-200/)**<br><sub>Claude 5.6 can return HTTP 200 with stop\_reason schema\_enforcement\_failed and bill generated tokens. Here is the cross-platform guard and…</sub>
-- **[Workday $750M AI ARR Claim: What the Q3 FY27 Filing Shows](https://janmejai.in/blog/workday-750m-ai-arr-claim-q3-fy27-autopsy/)**<br><sub>Workday claims over $750M in AI ARR (up 130% YoY), yet Q4 FY27 subscription growth guides to 10% and only 525 customers use Flex Credits…</sub>
-- **[Grok Bot at 11,000 PRs: Why Intent and Lint Beat Prompts](https://janmejai.in/blog/grok-bot-11000-prs-intent-skills-cross-family-evals/)**<br><sub>Lauren Tan and Matt Palmer unpack 11,000 monthly PRs, ~0.5% reverts, a 100-skill cap, and why cross-family judges catch self-preference…</sub>
-- **[1-Bit Qwen4 Quants Collapse to 17.7% on Local Agents](https://janmejai.in/blog/1-bit-qwen4-quants-collapse-local-agents/)**<br><sub>Hugging Face's Local LLM Leaderboard shows Qwen4-35B-A3B holds near 50% down to 2-bit on DeepSWE, then collapses to 17.7% at 1-bit.</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>Refreshed daily from <a href="https://janmejai.in/rss.xml">the RSS feed</a>. Three beats: LLM cost and inference economics · agents, skills and MCP · AI company autopsies.</sub>
